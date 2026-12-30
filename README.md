@@ -23,8 +23,8 @@ y aprendiendo nuevas tecnologías.
 Soy Irene y este espacio reúne mis proyectos personales,
 académicos y de desarrollo.
 
-Me interesa la programación, el desarrollo de aplicaciones
-y la creación de soluciones tecnológicas.
+Soy técnico superior en desarrollo de aplicaciones web y me interesa la programación, el desarrollo de aplicaciones
+y la creación de soluciones tecnológicas innovadoras.
 
 ## 🚀 Proyectos destacados
 
@@ -34,13 +34,17 @@ Aplicación de gestión para una clínica dental,
 desarrollada como proyecto de fin de grado.
 
 **Tecnologías:**
-- Node.js
-- SQL
+![Node.js](https://img.shields.io/badge/Node.js-v22-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-v4.21.2-000000?style=for-the-badge&logo=express&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-v3.1.10-B4CA65?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-MySQL2%20v3.14.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-[Ver proyecto →](URL_DE_TU_REPOSITORIO)
+
+[Ver proyecto →]([URL_DE_TU_REPOSITORIO](https://github.com/irenea45/tfg_clinica_dental.git))
 
 **Objetivo:** desarrollar una herramienta para organizar
-y gestionar los procesos de una clínica dental.
+y gestionar las citas, el historial dental de los pacientes y
+horarios de los trabajadores de una clínica dental.
 
 ---
 
@@ -56,8 +60,26 @@ relacionados con el desarrollo de software.
 | Tecnología | Área |
 |---|---|
 | Node.js | Desarrollo backend |
+| Express.js | Framework backend |
+| JavaScript | Lenguaje de programación |
+| PHP | Desarrollo web backend |
+| Java | Lenguaje de programación |
 | SQL | Bases de datos |
-| Git / GitHub | Control de versiones |
+| MySQL | Gestión de bases de datos |
+| Bootstrap | Diseño y desarrollo frontend |
+| CSS3 | Estilos y diseño web |
+| EJS | Plantillas dinámicas |
+| Git | Control de versiones |
+| GitHub | Alojamiento y gestión de repositorios |
+| bcryptjs | Cifrado de contraseñas |
+| express-session | Gestión de sesiones |
+| dotenv | Gestión de variables de entorno |
+| cookie-parser | Gestión de cookies |
+| http-errors | Gestión de errores HTTP |
+| Nodemailer | Envío de correos electrónicos |
+| SweetAlert2 | Alertas e interfaces interactivas |
+| Morgan | Registro de peticiones HTTP |
+| Debug | Depuración de aplicaciones |
 
 ## 📊 GitHub
 
@@ -75,7 +97,7 @@ relacionados con el desarrollo de software.
 
 **Gracias por visitar mi perfil.**
 
-⭐ Siempre aprendiendo, creando y mejorando.
+⭐ Siempre aprendiendo, creando y mejorando hasta conseguir un mejor resultado.
 
 </div>
 
