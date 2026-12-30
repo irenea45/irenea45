@@ -8,6 +8,7 @@
 Explorando el desarrollo de software, creando proyectos
 y aprendiendo nuevas tecnologías.
 <br>
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -20,8 +21,6 @@ y aprendiendo nuevas tecnologías.
 
 </div>
 
----
-
 ## 👋 Sobre mí
 
 Soy Irene y este espacio reúne mis proyectos personales,
@@ -30,37 +29,22 @@ académicos y de desarrollo.
 Soy técnico superior en desarrollo de aplicaciones web y me interesa la programación, el desarrollo de aplicaciones
 y la creación de soluciones tecnológicas innovadoras.
 
+---
+
 ## 🚀 Proyectos destacados
 
-### 🦷 Dental Clinic Management System
+| Proyectos | Tecnologías |
+| :--- | :--- |
+| **1.🦷 TFG Clínica Dental**<br><br>Aplicación de gestión para una clínica dental, desarrollada como proyecto de fin de grado.<br><br>**Objetivo:** desarrollar una herramienta para organizar y gestionar las citas, el historial dental de los pacientes y horarios de los trabajadores de una clínica dental.<br><br>[![Ver proyecto](https://img.shields.io/badge/Ver_proyecto_%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irenea45/tfg_clinica_dental.git) | ![Node.js](https://img.shields.io/badge/Node.js-v22-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)<br>![Express](https://img.shields.io/badge/Express.js-v4.21.2-000000?style=for-the-badge&logo=express&logoColor=white)<br>![EJS](https://img.shields.io/badge/EJS-v3.1.10-B4CA65?style=for-the-badge)<br>![MySQL](https://img.shields.io/badge/MySQL-MySQL2%20v3.14.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
 
-Aplicación de gestión para una clínica dental,
-desarrollada como proyecto de fin de grado.
-
-**Tecnologías:**
-
-![Node.js](https://img.shields.io/badge/Node.js-v22-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-v4.21.2-000000?style=for-the-badge&logo=express&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-v3.1.10-B4CA65?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-MySQL2%20v3.14.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-
-[Ver proyecto →]([URL_DE_TU_REPOSITORIO](https://github.com/irenea45/tfg_clinica_dental.git))
-
-**Objetivo:** desarrollar una herramienta para organizar
-y gestionar las citas, el historial dental de los pacientes y
-horarios de los trabajadores de una clínica dental.
-
----
 
 ### 💻 Otros proyectos
 
-Aquí encontrarás otros proyectos, prácticas y experimentos
-relacionados con el desarrollo de software.
+Aquí encontrarás otros proyectos, prácticas y experimentos que he realizado a lo largo de estos años aprendiendo como desarrolladora.
 
 [Consultar mis repositorios →](https://github.com/irenea45?tab=repositories)
 
-## 🛠️ Tecnologías
+## 🛠️ Tecnologías Utilizadas
 
 | Tecnología | Área |
 |---|---|
@@ -86,15 +70,6 @@ relacionados con el desarrollo de software.
 | Morgan | Registro de peticiones HTTP |
 | Debug | Depuración de aplicaciones |
 
-## 📊 GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=irenea45&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=irenea45&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
